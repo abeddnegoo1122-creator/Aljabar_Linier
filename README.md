@@ -28,3 +28,11 @@ git push -u origin main
 2. Impor repositori GitHub Anda.
 3. Vercel akan membaca `vercel.json` secara otomatis (`npm run build`, output `dist`, dan API serverless `/api/index.ts`).
 4. Klik **Deploy**. Tidak ada environment variable wajib karena data pasar diambil langsung oleh serverless API.
+
+## Menjalankan di Google Colab
+
+Repositori ini sudah dilengkapi notebook `Laju_Saham_Colab.ipynb` dan backend Python `colab_server.py` (berbasis `yfinance` + `Flask`):
+
+1. Buka [Google Colab](https://colab.research.google.com), pilih **File -> Upload notebook** (atau tab **GitHub**), lalu buka `Laju_Saham_Colab.ipynb`.
+2. Masukkan URL repositori GitHub Anda di parameter `REPO_URL` pada Sel 1, lalu jalankan Sel 1 untuk menginstal `yfinance`, `flask`, dan membangun frontend (`dist/`).
+3. Jalankan Sel 2 untuk menyalakan server dan menampilkan aplikasi grafik real-time langsung di dalam output sel Colab (tanpa perlu ngrok).
