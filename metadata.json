@@ -1,0 +1,6 @@
+{
+  "name": "Laju Saham",
+  "description": "Kalkulator simulasi investasi saham berbasis data historis dan grafik real-time Yahoo Finance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
